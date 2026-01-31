@@ -1,0 +1,34 @@
+{
+  "id": "cap-pham-tru",
+  "title": "Cặp phạm trù Cái riêng và Cái chung",
+  "children": [
+    {
+      "id": "khai-niem-co-ban",
+      "title": "Khái niệm cơ bản",
+      "children": [
+        { "id": "cai-rieng", "title": "Cái riêng" },
+        { "id": "cai-chung", "title": "Cái chung" },
+        { "id": "cai-don-nhat", "title": "Cái đơn nhất" }
+      ]
+    },
+    {
+      "id": "moi-quan-he-bien-chung",
+      "title": "Mối quan hệ biện chứng",
+      "children": [
+        { "id": "cai-chung-trong-cai-rieng", "title": "Cái chung tồn tại trong cái riêng" },
+        { "id": "cai-rieng-trong-cai-chung", "title": "Cái riêng tồn tại trong mối liên hệ với cái chung" },
+        { "id": "khac-biet-pham-vi", "title": "Sự khác biệt về phạm vi và chiều sâu" },
+        { "id": "su-chuyen-hoa", "title": "Sự chuyển hóa" }
+      ]
+    },
+    {
+      "id": "y-nghia-phuong-phap-luan",
+      "title": "Ý nghĩa phương pháp luận",
+      "children": [
+        { "id": "tim-cai-chung", "title": "Tìm cái chung trong cái riêng" },
+        { "id": "van-dung-cai-chung", "title": "Vận dụng cái chung để cải tạo cái riêng" },
+        { "id": "tao-dieu-kien", "title": "Tạo điều kiện cho sự chuyển hóa" }
+      ]
+    }
+  ]
+}

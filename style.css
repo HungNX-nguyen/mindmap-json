@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+}
+
+#tree {
+  padding: 20px;
+}
+
+.node {
+  margin-left: 20px;
+}
+
+.node-title {
+  display: inline-flex;
+  align-items: center;
+  background: #2f3e46;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 4px 0;
+}
+
+.node-title:hover {
+  background: #3f5c65;
+}
+
+.arrow {
+  margin-right: 6px;
+  font-weight: bold;
+}
+
+.children {
+  margin-left: 24px;
+  display: none;
+}
